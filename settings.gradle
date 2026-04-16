@@ -1,0 +1,10 @@
+pluginManagement {
+    repositories {
+        maven("https://dist.labymod.net/api/v1/maven/release/")
+        gradlePluginPortal()
+    }
+}
+
+rootProject.name = "GermanminerAssistant"
+
+include(":game-runner:1.20.1")
