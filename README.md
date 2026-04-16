@@ -1,2 +1,0 @@
-# germanminer-assisant
-aaaaaaaaaaaaaaaaaaaa
